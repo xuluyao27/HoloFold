@@ -2,6 +2,7 @@
 
 **折叠屏 iPhone Duo 上的裸眼"全息"显示。** 把内屏折成 L 形或 V 形，HoloFold 会把两半屏幕变成一扇通向小型 3D 舞台的窗户：你移动头部，舞台上的东西纹丝不动，就像真的立在那里。
 
+[![CI](https://github.com/xuluyao27/HoloFold/actions/workflows/ci.yml/badge.svg)](https://github.com/xuluyao27/HoloFold/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Platform: iOS 27.1+](https://img.shields.io/badge/platform-iOS%2027.1%2B-lightgrey.svg)
 ![Swift 5](https://img.shields.io/badge/Swift-5-orange.svg)

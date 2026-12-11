@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- Continuous integration: GitHub Actions builds the app and runs the unit tests on every push and pull request.
+
 ## [1.0.0] - 2026-12-10
 
 First public release.

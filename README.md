@@ -2,6 +2,7 @@
 
 **A glasses-free "hologram" for the foldable iPhone Duo.** Fold the inner screen to an L or a V, and HoloFold turns the two halves into a window onto a small 3D stage that stays put while you move your head.
 
+[![CI](https://github.com/xuluyao27/HoloFold/actions/workflows/ci.yml/badge.svg)](https://github.com/xuluyao27/HoloFold/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Platform: iOS 27.1+](https://img.shields.io/badge/platform-iOS%2027.1%2B-lightgrey.svg)
 ![Swift 5](https://img.shields.io/badge/Swift-5-orange.svg)
