@@ -16,7 +16,8 @@ permissions:
 jobs:
   test:
     name: Build and test
-    runs-on: macos-latest
+    # GitHub's Xcode 27 image: the iOS 27 SDK and the iPhone Duo simulator are not on macos-latest yet.
+    runs-on: xcode-27
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -51,7 +52,7 @@ jobs:
           xcodebuild test \
             -project HoloFold.xcodeproj \
             -scheme HoloFold \
-            -destination "platform=iOS Simulator,name=${{ steps.sim.outputs.name }}" \
+            -destination "platform=iOS Simulator,name=${{ steps.sim.outputs.name }},OS=latest" \
             -resultBundlePath TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO | tail -n 60
 
