@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting guide
+    url: https://github.com/xuluyao27/HoloFold/blob/main/docs/troubleshooting.md
+    about: Build, signing, tracking and "the 3D effect looks weak" problems are covered here.
+  - name: Report a security vulnerability
+    url: https://github.com/xuluyao27/HoloFold/security/advisories/new
+    about: Please report security problems privately, not in a public issue.

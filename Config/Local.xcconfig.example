@@ -1,0 +1,11 @@
+// Copy this file to Config/Local.xcconfig and fill in your own values.
+// Local.xcconfig is git-ignored, so your identifiers never end up in a commit.
+
+// Your Apple Developer Team ID (10 characters). Find it in Xcode under
+// Settings > Accounts, or leave empty and pick a team in
+// Signing & Capabilities after opening the project.
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Any reverse-DNS prefix you own. Free "Personal Team" accounts need a
+// bundle ID nobody else has registered.
+BUNDLE_ID_PREFIX = com.yourname

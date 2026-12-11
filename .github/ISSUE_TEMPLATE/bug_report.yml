@@ -1,0 +1,49 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Fold to about 110° and place the phone on a table
+        2. Choose the Aquarium scene
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: iPhone Duo, iOS 27.2 (or "iPhone Duo simulator, Xcode 27.2")
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: HoloFold version or commit
+      placeholder: 1.0.0 / a1b2c3d
+  - type: dropdown
+    id: placement
+    attributes:
+      label: Placement
+      options: [Auto, Tabletop, Handheld, Not relevant]
+  - type: input
+    id: status
+    attributes:
+      label: Status row
+      description: Hinge angle and tracking state shown at the top of the control panel
+      placeholder: 112°, Tabletop, Tracking Eyes 38 cm
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: A screenshot with the control panel visible helps a lot. Please do not include anything private.

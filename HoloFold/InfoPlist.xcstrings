@@ -1,0 +1,60 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "comment": "Privacy - Camera Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendet die Frontkamera, um die Position deiner Augen zu verfolgen, damit die 3D-Szene deinem Blickwinkel folgt. Das Video wird nur auf diesem Gerät verarbeitet und nie gespeichert oder hochgeladen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses the front camera to track where your eyes are so the 3D scene follows your viewpoint. Video is processed on this device only and is never saved or uploaded."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa la cámara frontal para seguir la posición de tus ojos y que la escena 3D siga tu punto de vista. El vídeo se procesa solo en este dispositivo y nunca se guarda ni se sube."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilise la caméra avant pour suivre la position de vos yeux afin que la scène 3D suive votre point de vue. La vidéo est traitée uniquement sur cet appareil et n’est jamais enregistrée ni envoyée."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前面カメラで目の位置を追跡し、視点に合わせて3D表示を変化させます。映像はこのデバイス内でのみ処理され、保存や送信はされません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전면 카메라로 눈의 위치를 추적하여 시점에 따라 3D 화면이 바뀝니다. 영상은 이 기기에서만 처리되며 저장되거나 업로드되지 않습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用前置摄像头追踪你的眼睛位置，让 3D 画面随视角变化。画面只在本机处理，不会保存或上传。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用前置相機追蹤你的眼睛位置，讓 3D 畫面隨視角變化。影像只在本機處理，不會儲存或上傳。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

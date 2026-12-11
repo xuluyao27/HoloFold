@@ -1,0 +1,14 @@
+// Shared build settings for every target and configuration.
+//
+// Personal values (signing team, bundle ID prefix) do NOT belong here.
+// Copy Local.xcconfig.example to Local.xcconfig and edit that file instead;
+// it is git-ignored and overrides the defaults below.
+
+// Reverse-DNS prefix used for bundle identifiers: <prefix>.HoloFold
+BUNDLE_ID_PREFIX = com.example
+
+// Apple Developer Team ID used for automatic signing. Required to run on a
+// real device; not needed for the simulator.
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
